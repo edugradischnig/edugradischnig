@@ -1,5 +1,12 @@
 ## Hi there 👋
 
+My name is Eduardo, i'm a Brazilian Computer Technician at [IFRS](https://ifrs.edu.br) interested in web development.
+
+- 🔭 I’m currently working at [Madesa Furniture](https://www.madesa.com), where I develop and maintain a Warehouse Management System (WMS).
+- 🌱 I’m currently studying AWS to obtain the AWS Certified Cloud Practitioner (CCP) certification.
+- 👯 I’m looking to collaborate on Laravel projects.
+- 📫 How to reach me: eduardoluizgradischnig@gmail.com
+
 <!--
 **edugradischnig/edugradischnig** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
